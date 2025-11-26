@@ -85,10 +85,4 @@ if __name__ == '__main__':
         plt.show()  # Mostrar la imagen al final
     except Exception as e:
         print("RECHAZA:", e)
-<<<<<<< HEAD
-        
-        
 
-
-=======
->>>>>>> 1dcb57a9626f14ef1f352329285b9e3e7e4161c7
